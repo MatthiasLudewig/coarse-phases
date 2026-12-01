@@ -52,7 +52,7 @@ Let $(X, \cB, \cC)$ be a bornological coarse space and let $\cA$ and $\cD$ be sp
 
 For an entourage $E$, a unital $*$-homomorphism $\varphi : \cA_X \to \cD_X$ between the quasi-local algebras is $E$-*controlled*, if
 $$
-\varphi(\cA_B) \subseteq \cA_{B_E}
+\varphi(\cA_B) \subseteq \cD_{B_E}
 $$
 for all bounded subsets $B \subseteq X$.
 It is *controlled* if it is $E$-controlled for some entourage $E$.
