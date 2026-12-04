@@ -18,10 +18,10 @@ A *controlled gapped phase* on $\cA$ is a pair $(D,\omega)$ consisting of a {prf
 
 ### A trivial gapped representative
 
-Let $\cA$ be a spin system over bornological coarse space $(X, \cB, \cC)$ and let $\omega_0$ be a {prf:ref}`pure factor state <def-pure-factor-state>`.
+Let $\cA$ be a spin system over a bornological coarse space $(X, \cB, \cC)$ and let $\omega_0$ be a {prf:ref}`pure factor state <def-pure-factor-state>`.
 Then there is a derivation $D_0$ turning the pair $(D_0, \omega_0)$ into a gapped phase.
 
-For the construction, let $p_x\in\cA_x$ be the rank-one projection representing $\omega_x$, and put $h_x=1-p_x$.
+For the construction, write $\cA_X = \bigotimes_{x \in X} \cA_x$ and, correspondingly, $\omega_0 = \bigotimes_{x \in X} \omega_x$ and let $p_x\in\cA_x$ be the rank-one projection representing $\omega_x$, and put $h_x=1-p_x$.
 Define
 $$
 D_0(a)=i\sum_{x\in X}[h_x,a],\qquad a\in\cA_X^{\mathrm{alg}}.
