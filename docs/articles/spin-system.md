@@ -169,4 +169,21 @@ A *pointed (stable) spin system* is a (stable) spin system $\cA$ on $X$ together
 Note that if the spin system is stable, we require the pure factor state $\omega$ to be {prf:ref}`locally normal <def-controlled-state-stable>` as well.
 Concisely, $\omega$ is a state on the quasi-local algebra $\cA_X$ whose restriction to each local von Neumann algebra $\cA_B$ is a pure normal state.
 
-For pointed spin systems $(\cA, \omega)$, $(\cB, \nu)$, a controlled morphism $\varphi : \cA \to \cB$ *preserves the states* if $\omega = \nu \circ \varphi$.
+```{prf:definition} Homomorphisms of pointed spin systems
+:nonumber:
+:label: def-homomorphisms-of-pointed-spin-system
+
+Let $(\cA, \omega)$ and $(\cA', \omega')$ be pointed stable spin systems over $X$ and let $\varphi : \cA \to \cA'$ be a controlled homomorphism.
+We say that $\varphi$ *preserves the states* if
+$$
+\omega = \omega' \circ \varphi.
+$$
+We say that $\varphi$ *preserves the sector* if the GNS representations of $\omega$ and $\omega' \circ \varphi$ are equivalent.
+```
+
+For a controlled automorphism $\varphi:\cA\to\cA$ with $\omega'=\omega$, sector preservation is equivalent to extendibility to a normal $*$-automorphism of the von Neumann completion $\pi_\omega(\cA_X)''$ in the GNS representation of $\omega$.
+It is a classical theorem that this is the case if and only if $\omega$ and $\omega \circ \varphi$ are *asymptotically equivalent*, meaning that
+$$
+\lim_{B \in \cB} \|(\omega \circ \varphi)|_{\cA_{X \setminus B}} - \omega|_{\cA_{X \setminus B}}\| = 0.
+$$
+See [Bratteli–Robinson, *Operator Algebras and Quantum Statistical Mechanics 1*, second edition, Corollary 2.6.11, p. 128](https://link.springer.com/book/10.1007/978-3-662-02520-8), under the hypotheses of Theorem 2.6.10; the quasi-equivalence criterion is also recalled in [Naaijkens, proof of Theorem 3.7, p. 11](https://arxiv.org/pdf/1012.3857#page=11) ({ref}`bibliographic details <bib-naaijkens-localized-endomorphisms>`).

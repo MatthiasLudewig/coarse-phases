@@ -50,6 +50,12 @@ Daniel S. Freed and Michael J. Hopkins, [Reflection positivity and invertible to
 
 Akitaka Kishimoto, Narutaka Ozawa, and Shôichirô Sakai, [Homogeneity of the pure state space of a separable $C^*$-algebra](https://arxiv.org/abs/math/0110152), Canadian Mathematical Bulletin **46** (2003), 365–372.
 
+(bib-naaijkens-localized-endomorphisms)=
+## Naaijkens: localized endomorphisms in the toric code
+
+Pieter Naaijkens, [Localized endomorphisms in Kitaev's toric code on the plane](https://arxiv.org/abs/1012.3857), Reviews in Mathematical Physics **23** (2011), 347–373.
+The proof of Theorem 3.7, p. 11 of the arXiv version, recalls the quasi-equivalence criterion for factorial states, citing Bratteli–Robinson, Corollary 2.6.11.
+
 (bib-open-mapping-polish-actions)=
 ## Gómez–Pinedo–Uzcátegui: the open mapping principle
 
